@@ -1,0 +1,29 @@
+{
+  "name": "@complete-web-template/auth",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "echo 'skip'"
+  },
+  "dependencies": {
+    "@better-auth/api-key": "1.6.6",
+    "@better-auth/drizzle-adapter": "1.6.6",
+    "@complete-web-template/db": "workspace:*",
+    "@noble/ciphers": "2.1.1",
+    "better-auth": "1.6.6",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}

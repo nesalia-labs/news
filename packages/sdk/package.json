@@ -1,0 +1,30 @@
+{
+  "name": "@complete-web-template/sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "echo 'skip'",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "dependencies": {
+    "@complete-web-template/api": "workspace:*",
+    "@trpc/client": "^11.17.0"
+  },
+  "devDependencies": {
+    "@complete-web-template/test-utils": "workspace:*",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  }
+}
